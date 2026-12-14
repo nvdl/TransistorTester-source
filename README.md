@@ -4,6 +4,8 @@ This is work in progress and the firmware for MK-328 tester has not been finaliz
 
 # Location of binaries
 Compiled binaries are located at "trunk/mega328_MK-328".
+Both the flash and EEPROM files need to be written to the device.
+The device will need recalibration after writing the EEPROM.
 
 # MK-328 Tester
 ![mk-328-1](images/mk-328-1.jpg?raw=true "MK-328-1")
