@@ -2,6 +2,9 @@
 As of now, this fork targets MK-328 tester specifically.
 This is work in progress and the firmware for MK-328 tester has not been finalized.
 
+# Location of binaries
+Compiled binaries are located at "trunk/mega328_MK-328".
+
 # MK-328 Tester
 ![mk-328-1](images/mk-328-1.jpg?raw=true "MK-328-1")
 
